@@ -8,8 +8,8 @@
 ## Как запустить
 
 1. Скачайте или клонируйте репозиторий.
-2. Откройте EngineTestMap.uproject в Unreal Engine 5.7.4.
-3. Для сборки под Windows использовался Visual Studio 2022 с инструментами C++.
+2. Откройте EngineTestMap.uproject в Unreal Engine 5.7.4. 
+3. Для сборки под Windows использовался Visual Studio 2022 с инструментами C++. Для сборки C++-кода под Windows нужны **MSVC v143 (x64)** и **Windows SDK**.
 4. Нажмите Play.
 
 ## Управление
